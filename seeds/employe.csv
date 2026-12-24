@@ -1,0 +1,5 @@
+e_id,e_name,dep,salary
+10,'a','it',10000
+11,'b','hr',5000
+12,'c','finance',12000
+13,'d',null,50

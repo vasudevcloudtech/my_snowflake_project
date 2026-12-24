@@ -1,0 +1,5 @@
+branch_id,ifsc_code,branch_name,city,region_zone,branch_manager_id,branch_tier,contact_phone,is_active,updated_at
+BR001,HDFC0001021,Banjara Hills Main,Hyderabad,north,EMP250,Metro,040-23351001,true,2026-01-01 09:00:00
+BR002,HDFC0002045,Andheri West Link,Mumbai,West,EMP209,Metro,022-26314002,true,2026-01-01 09:00:00
+BR004,HDFC0003089,kothapeta,kodumur,South zone,EMP502,rural,080-25211199,true,2026-04-09 09:00:00
+BR005,HDFC0003090,terubazar,rajoli,south,EMP504,urban,080-25211200,true,2026-04-09 09:00:00

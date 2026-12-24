@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: source_sf10
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF10
+    tables:
+      - name: CUSTOMER
+      - name: ORDERS
+
+  - name: source_data
+    database: DEMOSF
+    schema: PUBLIC
+    tables:
+      - name: ORDERS
+      - name: CUSTOMER_SOURCE

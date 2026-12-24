@@ -1,0 +1,1 @@
+with base as( select * from customer)
